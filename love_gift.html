@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Love Gift for Zaine 💖</title>
+<style>
+  body {
+    background: linear-gradient(to bottom right, #ffc0cb, #ffb6c1);
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    text-align: center;
+    padding: 50px;
+  }
+  h1 {
+    font-size: 3em;
+    color: #fff;
+    text-shadow: 2px 2px #ff69b4;
+  }
+  p {
+    font-size: 1.5em;
+    color: #fff;
+    margin-bottom: 30px;
+  }
+  .cat-img {
+    width: 250px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px #fff;
+    margin-bottom: 30px;
+    cursor: pointer;
+    transition: transform 0.3s;
+  }
+  .cat-img:hover {
+    transform: rotate(10deg) scale(1.1);
+  }
+  .button {
+    padding: 15px 30px;
+    margin: 10px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+  .yes {
+    background-color: #ff69b4;
+    color: #fff;
+  }
+  .no {
+    background-color: #fff;
+    color: #ff69b4;
+    border: 2px solid #ff69b4;
+  }
+  .button:hover {
+    transform: scale(1.1);
+  }
+</style>
+</head>
+<body>
+
+<h1>I love Zaine 💖</h1>
+<p>Do you want to stay with me forever?</p>
+
+<img src="https://cataas.com/cat/cute" class="cat-img" alt="Cute Cat" onclick="alert('You made me smile 😻')" />
+
+<br>
+<button class="button yes" onclick="response('Yes')">Yes</button>
+<button class="button no" onclick="response('No')">No</button>
+
+<script>
+function response(answer) {
+    if(answer === 'Yes') {
+        alert("Yay! 😍 Forever together 💖");
+    } else {
+        alert("Oh no! 😢 I hope we can change your mind 💔");
+    }
+}
+</script>
+
+</body>
+</html>
